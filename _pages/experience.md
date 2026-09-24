@@ -27,7 +27,7 @@ nav_order: 3
 </div>
 
 <div class="exp-entry">
-  <div class="exp-logo"><img src="{{ '/assets/img/logos/seu.png' | relative_url }}" alt="SEU"></div>
+  <div class="exp-logo"><img src="{{ '/assets/img/logos/seu-official.png' | relative_url }}" alt="Southeast University"></div>
   <div class="exp-body">
     <strong>Southeast University</strong>, Nanjing, China &nbsp;·&nbsp; <em>Aug. 2019 – June 2022</em><br>
     M.Eng. in Computer Science &amp; Engineering (Minor in NLP). Top 10%.<br>
@@ -36,7 +36,7 @@ nav_order: 3
 </div>
 
 <div class="exp-entry">
-  <div class="exp-logo"><img src="{{ '/assets/img/logos/seu.png' | relative_url }}" alt="SEU"></div>
+  <div class="exp-logo"><img src="{{ '/assets/img/logos/seu-official.png' | relative_url }}" alt="Southeast University"></div>
   <div class="exp-body">
     <strong>Southeast University</strong>, Nanjing, China &nbsp;·&nbsp; <em>Aug. 2015 – May 2019</em><br>
     B.Eng. in Computer Science &amp; Engineering (Minor in Software Engineering). Top 30%.
@@ -75,7 +75,7 @@ nav_order: 3
 </div>
 
 <div class="exp-entry">
-  <div class="exp-logo"><img src="{{ '/assets/img/logos/edinburgh.png' | relative_url }}" alt="Edinburgh"></div>
+  <div class="exp-logo"><img src="{{ '/assets/img/logos/edinburgh-official.svg' | relative_url }}" alt="University of Edinburgh"></div>
   <div class="exp-body">
     <strong>Visiting Researcher</strong>, Informatics Forum, University of Edinburgh, UK &nbsp;·&nbsp; <em>Jan. 2025 – June 2025</em><br>
     Supervisor: Prof. Jeff Z. Pan.<br>
@@ -121,7 +121,7 @@ nav_order: 3
 </div>
 
 <div class="exp-entry">
-  <div class="exp-logo"><img src="{{ '/assets/img/logos/seu.png' | relative_url }}" alt="SEU"></div>
+  <div class="exp-logo"><img src="{{ '/assets/img/logos/seu-official.png' | relative_url }}" alt="Southeast University"></div>
   <div class="exp-body">
     <strong>Master Student</strong>, Atur Lab, Southeast University, Nanjing, China &nbsp;·&nbsp; <em>Mar. 2019 – Aug. 2022</em><br>
     Supervisor: Prof. Zhiqiang Gao.<br>
