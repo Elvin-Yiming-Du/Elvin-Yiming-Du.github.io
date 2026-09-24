@@ -7,12 +7,12 @@ subtitle: >
 
 profile:
   align: right
-  image: ymdu.jpg
-  image_circular: true
+  image: yiming-du-talk.png
+  image_circular: false
   more_info: >
-    <p>Room 615, ERB</p>
-    <p>The Chinese University of Hong Kong</p>
-    <p>Shatin, New Territories, Hong Kong, China</p>
+    <p>Huawei Hong Kong Research Institute</p>
+    <p>LegoX Team</p>
+    <p>Hong Kong, China</p>
 
 selected_papers: true
 social: true
@@ -26,22 +26,28 @@ latest_posts:
   enabled: false
 ---
 
-Hi, I am **Yiming (Elvin) DU**. I am a PhD candidate at the **Chinese University of Hong Kong**, pursuing my PhD in the Department of SEEM under the supervision of <a href='https://www.se.cuhk.edu.hk/people/academic-staff/prof-wong-kam-fai/'>Professor Kam-Fai Wong</a>. I conduct my research at the <a href='https://www1.se.cuhk.edu.hk/~moelab/'>MoE Key Laboratory of High Confidence Software Technologies (MoE Lab)</a>.
+Hi, I am **Yiming (Elvin) DU**, a researcher at **Huawei Hong Kong Research Institute**, a member of the **[LegoX team](https://github.com/LegoX)**, and a core contributor to **[LEGO-RL](https://github.com/LegoX/Lego-RL)**. My research focuses on **coding agents, agentic reinforcement learning, and large language model agents**. Recently, I have been working on long-horizon agent RL in real-world software engineering environments, harness-native training, and consistency between training and inference.
 
-From Jan. 2025 to June 2025, I was a visiting researcher at <a href='https://edinburghnlp.inf.ed.ac.uk/'>EdinburghNLP</a>, working with <a href='https://knowledge-representation.org/j.z.pan/'>Prof. Jeff Z. Pan</a>. I have also been a research intern at **Huawei Noah's Ark Lab** (mentored by Baojun Wang), **SenseTime Research** (mentored by Fei Tan), and previously did research stints at **Imperial College London** (with Prof. Lucia Specia) and **City University of Hong Kong** (Web Mining Lab). Prior to CUHK, I obtained my M.Eng. and B.Eng. in Computer Science from **Southeast University**.
+I received my Ph.D. from **The Chinese University of Hong Kong**, where I was supervised by [Prof. Kam-Fai Wong](https://www.se.cuhk.edu.hk/people/academic-staff/prof-wong-kam-fai/) in the Department of SEEM and the [MoE Key Laboratory of High Confidence Software Technologies](https://www1.se.cuhk.edu.hk/~moelab/). From January to June 2025, I visited [EdinburghNLP](https://edinburghnlp.inf.ed.ac.uk/), working with [Prof. Jeff Z. Pan](https://knowledge-representation.org/j.z.pan/). Previously, I interned at Huawei Noah's Ark Lab and SenseTime Research, and conducted research at Imperial College London and City University of Hong Kong. I received my M.Eng. and B.Eng. in Computer Science from Southeast University.
 
-My research lies at the intersection of **memory, dialogue, and LLM agents**. My long-term goal is to build personal AI assistants that can remember, reason over time, and self-evolve through interaction.
+My broader goal is to build agents that learn from interaction, retain useful experience, and reliably solve complex tasks over time. My work has appeared in venues including ICLR, AAAI, EMNLP, and ACM Computing Surveys.
 
 #### Research Interests
 
-- **Memory for LLM Agents.** Long-term & parametric memory, memory operations, retrieval-augmented and reinforcement-learning–based memory reasoning for multi-session agents.
-  <br/>*Representative works:* [MEMORY-T1 (ICLR 2026)](/publications/), [MemGuide (AAAI 2026)](/publications/), [PerLTQA (Best Paper, SIGHAN 2024)](/publications/), [Rethinking Memory in AI (Survey)](https://github.com/Elvin-Yiming-Du/Survey_Memory_in_AI).
+- **Coding Agents & Agentic Reinforcement Learning.** Long-horizon learning in real software engineering environments, harness-native training, and training–inference consistency. I study how to train reliable coding agents within the tools and execution workflows they use at deployment.
+  <br/>*Representative works:* [LEGO-RL](https://arxiv.org/abs/2608.17393), [SWE-Lego](https://arxiv.org/abs/2601.01426).
 
-- **Dialogue Systems & Personal Assistants.** Multi-turn dialogue modeling, personalization, multi-modal & multi-session conversation.
-  <br/>*Representative works:* [ReSURE (EMNLP 2025)](/publications/), [Sticker Retrieval (AAAI 2025)](/publications/), [Flexibly Utilize Memory (EMNLP 2025)](/publications/).
+- **Memory & Reasoning for LLM Agents.** Long-term and multimodal memory, temporal reasoning, and retrieval over extended interactions, connecting my earlier work on personal assistants with agents that learn from experience.
+  <br/>*Representative works:* [MEMORY-T1 (ICLR 2026)](/publications/), [MemGuide (AAAI 2026)](/publications/), [MemLens](https://arxiv.org/abs/2605.14906), [Multimodal Retrieval Heads](https://arxiv.org/abs/2605.27243), [PerLTQA (Best Paper, SIGHAN 2024)](/publications/), [Rethinking Memory in AI](https://github.com/Elvin-Yiming-Du/Survey_Memory_in_AI).
 
-- **Data Selection for LLM Training.** High-quality multi-turn data curation, noise-robust SFT/RL training pipelines for Edge LLMs.
-  <br/>*Representative work:* [ReSURE (EMNLP 2025)](/publications/).
+- **Data & Learning for Interactive Agents.** High-quality trajectory and dialogue data, robust supervised fine-tuning, and personalized multi-turn interaction, spanning software engineering agents and conversational assistants.
+  <br/>*Representative works:* [SWE-Lego](https://arxiv.org/abs/2601.01426), [ReSURE (EMNLP 2025)](/publications/), [Flexibly Utilize Memory (EMNLP 2025)](/publications/), [Sticker Retrieval (AAAI 2025)](/publications/).
+
+#### Featured Project
+
+**LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents** brings reinforcement learning to native coding-agent harnesses, with an emphasis on faithful optimization, reliable execution, and observable training.
+
+[Paper](https://arxiv.org/abs/2608.17393) · [GitHub](https://github.com/LegoX/Lego-RL) · [Hugging Face](https://huggingface.co/collections/Lego-X/lego-rl) · [Project / Docs](https://lego-rl.pages.dev/docs)
 
 #### Honors & Awards
 

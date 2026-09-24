@@ -48,9 +48,18 @@ nav_order: 3
 ## Research Experience
 
 <div class="exp-entry">
+  <div class="exp-logo"><img src="{{ '/assets/img/logos/huawei.png' | relative_url }}" alt="Huawei"></div>
+  <div class="exp-body">
+    <strong>Researcher</strong>, Huawei Hong Kong Research Institute &nbsp;·&nbsp; <em>Present</em><br>
+    Member of the <a href="https://github.com/LegoX">LegoX team</a> and core contributor to <a href="https://github.com/LegoX/Lego-RL">LEGO-RL</a>.<br>
+    Coding agents and agentic reinforcement learning, with a focus on long-horizon tasks in real software engineering environments, harness-native training, and training–inference consistency.
+  </div>
+</div>
+
+<div class="exp-entry">
   <div class="exp-logo"><img src="{{ '/assets/img/logos/cuhk.png' | relative_url }}" alt="CUHK"></div>
   <div class="exp-body">
-    <strong>Ph.D. Student</strong>, MoE Lab, The Chinese University of Hong Kong &nbsp;·&nbsp; <em>Aug. 2022 – Present</em><br>
+    <strong>Ph.D. Student</strong>, MoE Lab, The Chinese University of Hong Kong &nbsp;·&nbsp; <em>Aug. 2022 – Aug. 2026</em><br>
     Supervisor: Prof. Kam-Fai Wong.<br>
     Memory-Augmented Agents: long-term memory agents combining Retrieval-Augmented Generation (RAG) and Reinforcement Learning under multi-session dialogues.
   </div>
@@ -59,7 +68,7 @@ nav_order: 3
 <div class="exp-entry">
   <div class="exp-logo"><img src="{{ '/assets/img/logos/huawei.png' | relative_url }}" alt="Huawei"></div>
   <div class="exp-body">
-    <strong>Research Intern</strong>, Noah's Ark Lab, Huawei, Hong Kong &nbsp;·&nbsp; <em>July 2025 – Present</em><br>
+    <strong>Research Intern</strong>, Noah's Ark Lab, Huawei, Hong Kong &nbsp;·&nbsp; <em>From July 2025 (prior internship)</em><br>
     Mentor: Baojun Wang.<br>
     Temporal Reasoning: an RL framework to improve temporal reasoning for LLM agents.
   </div>

@@ -9,10 +9,10 @@ last_name: DU
 contact_note: >
   Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal homepage of Yiming (Elvin) Du — PhD candidate at The Chinese University of Hong Kong working on memory, dialogue systems, and LLM agents.
+  Personal homepage of Yiming (Elvin) Du, researcher at Huawei Hong Kong Research Institute, LegoX team member, and core contributor to LEGO-RL. Research interests include coding agents, agentic reinforcement learning, and memory for LLM agents.
 footer_text: >
   &copy; {{ site.time | date: '%Y' }} Yiming Du. Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: NLP, Memory, Agent # add your own keywords or leave empty
+keywords: Coding Agents, Agentic Reinforcement Learning, LEGO-RL, LLM Agents, Memory, NLP
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -145,7 +145,9 @@ disqus_shortname: al-folio # put your disqus shortname
 # Collections
 # -----------------------------------------------------------------------------
 
-# collections:
+collections:
+  news:
+    output: true
 #   books:
 #     output: true
 #   news:
