@@ -182,10 +182,17 @@
     },
     {
       "name": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
-      "publisher": "arXiv:2612.00862",
-      "releaseDate": "2026-12",
+      "publisher": "ICLR 2027",
+      "releaseDate": "2027",
       "url": "https://arxiv.org/abs/2612.00862",
       "summary": "Wang, R., Chen, J., Jiang, Y., Tao, C., Wang, S., Yang, S., Xiong, C., Du, Y., Yu, T., Yap, K.-H., Shang, L., Li, X.-H., Bai, H."
+    },
+    {
+      "name": "Proactive Recall for LLMs: Towards Reliable and Timely Task Execution",
+      "publisher": "ICLR 2027",
+      "releaseDate": "2027",
+      "url": "https://openreview.net/forum?id=DVmlxs4CST",
+      "summary": "Xiang, Y., Du, Y., Liu, H.W., Wong, K.-F., Liang, B."
     },
     {
       "name": "LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents",

@@ -40,7 +40,7 @@ My broader goal is to build agents that learn from interaction, retain useful ex
     <p>Long-horizon learning in real software engineering environments, harness-native training, and training–inference consistency. I study how to train reliable coding agents within the tools and execution workflows they use at deployment.</p>
     <div class="research-tags">
       <a class="research-pill" href="https://arxiv.org/abs/2608.17393">LEGO-RL</a>
-      <a class="research-pill" href="https://arxiv.org/abs/2612.00862">LegoReview</a>
+      <a class="research-pill" href="https://arxiv.org/abs/2612.00862">LegoReview (ICLR 2027)</a>
       <a class="research-pill" href="https://arxiv.org/abs/2606.03461">Terminal-Lego</a>
       <a class="research-pill" href="https://arxiv.org/abs/2601.01426">SWE-Lego</a>
     </div>
@@ -51,6 +51,7 @@ My broader goal is to build agents that learn from interaction, retain useful ex
     <p>Long-term and multimodal memory, temporal reasoning, and retrieval over extended interactions, connecting personal assistants with agents that learn from experience.</p>
     <div class="research-tags">
       <a class="research-pill" href="https://arxiv.org/abs/2605.14906">MemLens (ICLR 2027)</a>
+      <a class="research-pill" href="https://openreview.net/forum?id=DVmlxs4CST">Proactive Recall (ICLR 2027)</a>
       <a class="research-pill" href="https://openreview.net/forum?id=vQf2YR2Kpd">MEMORY-T1 (ICLR 2026)</a>
       <a class="research-pill" href="https://aclanthology.org/2026.emnlp-main.1264/">Retrieval Heads (EMNLP 2026)</a>
       <a class="research-pill" href="/publications/">MemGuide (AAAI 2026)</a>

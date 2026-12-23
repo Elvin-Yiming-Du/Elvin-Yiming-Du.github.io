@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎉 Our paper *MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models* is accepted to **ICLR 2027**! ([arXiv](https://arxiv.org/abs/2605.14906) · [Code](https://github.com/xrenaf/MEMLENS))
+🎉 Three papers accepted to **ICLR 2027**! *MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models* ([arXiv](https://arxiv.org/abs/2605.14906)), *LegoReview: Scaling Code Review Data with Verification from Pull Request Histories* ([arXiv](https://arxiv.org/abs/2612.00862)), and *Proactive Recall for LLMs: Towards Reliable and Timely Task Execution* ([OpenReview](https://openreview.net/forum?id=DVmlxs4CST)).
