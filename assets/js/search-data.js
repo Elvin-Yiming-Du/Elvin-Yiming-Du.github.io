@@ -78,8 +78,8 @@ ninja.data = [{
           section: "News",},{id: "news-new-collaborative-work-legoreview-scaling-code-review-data-with-verification-from-pull-request-histories-is-available-on-arxiv-with-open-tasks-verified-trajectories-and-models-on-github-and-hugging-face",
           title: '📄 New collaborative work LegoReview: Scaling Code Review Data with Verification from Pull...',
           description: "",
-          section: "News",},{id: "news-our-paper-memlens-benchmarking-multimodal-long-term-memory-in-large-vision-language-models-is-accepted-to-iclr-2027-arxiv-code",
-          title: '🎉 Our paper MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models is...',
+          section: "News",},{id: "news-three-papers-accepted-to-iclr-2027-memlens-benchmarking-multimodal-long-term-memory-in-large-vision-language-models-arxiv-legoreview-scaling-code-review-data-with-verification-from-pull-request-histories-arxiv-and-proactive-recall-for-llms-towards-reliable-and-timely-task-execution-openreview",
+          title: '🎉 Three papers accepted to ICLR 2027! MemLens: Benchmarking Multimodal Long-Term Memory in...',
           description: "",
           section: "News",},{
         id: 'social-email',
