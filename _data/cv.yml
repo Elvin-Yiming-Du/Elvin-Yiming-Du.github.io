@@ -2,13 +2,13 @@
   type: map
   contents:
     - name: Full Name
-      value: Yiming Du (Du Yiming)
+      value: Yiming (Elvin) Du
     - name: Email
-      value: ydu@se.cuhk.edu.hk
+      value: ymdu@link.cuhk.edu.hk
     - name: Affiliation
-      value: "PhD Student, The Chinese University of Hong Kong"
+      value: "Researcher, Huawei Hong Kong Research Institute (LegoX Team)"
     - name: Research Area
-      value: "Natural Language Processing, Memory-Augmented LLM Agents"
+      value: "Coding Agents, Agentic Reinforcement Learning, Memory for LLM Agents"
     - name: Website
       value: https://elvin-yiming-du.github.io/
     - name: Languages
@@ -17,43 +17,43 @@
 - title: Education
   type: time_table
   contents:
-    - title: "PhD in System Engineering and Engineering Management (Minor in NLP)"
+    - title: "Ph.D. in Systems Engineering and Engineering Management (Minor in NLP)"
       institution: "The Chinese University of Hong Kong, Hong Kong"
       year: "Aug. 2022 – Aug. 2026"
       description:
         - "Supervisor: Prof. Kam-Fai Wong (MoE Lab)."
         - "Research focus: memory-augmented dialogue systems, long-term memory in LLM agents."
     - title: "M.Eng. in Computer Science & Engineering (Minor in NLP)"
-      institution: "Southeast University, Jiangsu, China"
+      institution: "Southeast University, Nanjing, China"
       year: "Aug. 2019 – June 2022"
       description:
         - "Top 10%."
-        - "Supervisor: Prof. Gao Zhiqiang (Atur Lab)."
+        - "Supervisor: Prof. Zhiqiang Gao (Atur Lab)."
     - title: "B.Eng. in Computer Science & Engineering (Minor in Software Engineering)"
-      institution: "Southeast University, Jiangsu, China"
+      institution: "Southeast University, Nanjing, China"
       year: "Aug. 2015 – May 2019"
       description:
         - "Top 30%."
         - "Core courses: Artificial Intelligence, Machine Learning, Algorithm Analysis and Design, NLP."
 
-- title: Skills
-  type: list
-  contents:
-    - "<u>Languages:</u> Python, Java, C++, SQL, HTML/CSS"
-    - "<u>Libraries:</u> PyTorch, NumPy"
-
 - title: Research Experience
   type: time_table
   contents:
-    - title: "PhD Student, MoE Lab"
+    - title: "Researcher, LegoX Team"
+      institution: "Huawei Hong Kong Research Institute, Hong Kong"
+      year: "Sep. 2026 – Present"
+      description:
+        - "Core contributor to LEGO-RL."
+        - "Coding agents and agentic reinforcement learning, focusing on long-horizon tasks in real software engineering environments, harness-native training, and training–inference consistency."
+    - title: "Ph.D. Student, MoE Lab"
       institution: "The Chinese University of Hong Kong, Hong Kong"
-      year: "Aug. 2022 – Present"
+      year: "Aug. 2022 – Aug. 2026"
       description:
         - "Supervisor: Prof. Kam-Fai Wong."
-        - "Memory-Augmented Agents: novel long-term memory agent with Retrieval-Augmented Generation (RAG) and Reinforcement Learning under multi-session dialogues."
+        - "Memory-Augmented Agents: long-term memory agents combining RAG and Reinforcement Learning under multi-session dialogues."
     - title: "Research Intern, Noah's Ark Lab"
       institution: "Huawei, Hong Kong"
-      year: "July 2025 – Present"
+      year: "July 2025 – Aug. 2026"
       description:
         - "Mentor: Baojun Wang."
         - "Temporal Reasoning: developed an RL framework to improve temporal reasoning for LLM agents."
@@ -62,26 +62,26 @@
       year: "Jan. 2025 – June 2025"
       description:
         - "Supervisor: Prof. Jeff Z. Pan."
-        - "Personal Agent: explore parametric memory and contextual memory in personal assistants."
+        - "Personal Agent: parametric memory and contextual memory in personal assistants."
     - title: "Research Intern"
-      institution: "SenseTime, Shenzhen, China"
+      institution: "SenseTime Research, Shenzhen, China"
       year: "Aug. 2024 – Jan. 2025"
       description:
         - "Mentor: Fei Tan."
-        - "Data Selection: explore high-quality multi-turn dialogues for SFT and RL training."
-        - "Multi-turn Dialogue System: developed a noise-robust SFT pipeline for Edge LLMs."
+        - "Data Selection: high-quality multi-turn dialogues for SFT and RL training."
+        - "Multi-turn Dialogue System: noise-robust SFT pipeline for Edge LLMs."
     - title: "Visiting Researcher, Noah's Ark Lab"
       institution: "Huawei, Hong Kong"
       year: "Aug. 2023 – Aug. 2024"
       description:
         - "Mentor: Baojun Wang."
-        - "Memory in LLM Dialogue System: led the creation of a memory-based LLM dialogue system with RAG framework and FAISS vector databases."
+        - "Memory in LLM Dialogue System: memory-based LLM dialogue system with RAG framework and FAISS vector databases."
     - title: "Research Assistant, Web Mining Lab"
       institution: "City University of Hong Kong, Hong Kong"
       year: "Aug. 2021 – Feb. 2022"
       description:
-        - "Supervisor: Prof. Liu Xiaofan."
-        - "Sentence Classification: developed the DPCIPI model based on DNABERT for viral gene similarity evaluation."
+        - "Supervisor: Prof. Xiaofan Liu."
+        - "Sentence Classification: DPCIPI model based on DNABERT for viral gene similarity evaluation."
     - title: "Research Experience"
       institution: "Imperial College London, UK"
       year: "June 2021 – July 2021"
@@ -92,68 +92,26 @@
       institution: "Southeast University, Nanjing, China"
       year: "Mar. 2019 – Aug. 2022"
       description:
-        - "Supervisor: Prof. Gao Zhiqiang."
-        - "Text Generation: research on middle-representation language Pseudo-SQL to generate comparative questions."
+        - "Supervisor: Prof. Zhiqiang Gao."
+        - "Text Generation: middle-representation language Pseudo-SQL to generate comparative questions."
 
-- title: Selected Publications
+- title: Honors and Awards
   type: time_table
   contents:
-    - title: "MEMORY-T1: Reinforcement Learning for Temporal Reasoning in Multi-Session Agents"
-      authors: "<u>Yiming Du</u>, Baojun Wang, Yifan Xiang, Zhaowei Wang, Wenyu Huang, Boyang Xue, Bin Liang, Xingshan Zeng, Haoli Bai, Fei Mi, Lifeng Shang, Jeff Z. Pan, Yuxin Jiang, Kam-Fai Wong"
-      year: 2026
-      description: "ICLR 2026."
-    - title: "MemGuide: Intent-Driven Memory Selection for Goal-Oriented Multi-Session LLM Agents"
-      authors: "<u>Yiming Du*</u>, Bingbing Wang*, Yang He, Bin Liang, Baojun Wang, Zhongyang Li, Lin Gui, Jeff Z. Pan, Ruifeng Xu, Kam-Fai Wong"
-      year: 2026
-      description: "AAAI 2026 (Accepted, Oral). Co-first author."
-    - title: "ReSURE: Regularizing Supervision Unreliability for Multi-turn Dialogue Fine-tuning"
-      authors: "<u>Yiming Du</u>, Yifan Xiang, Bin Liang, Dahua Lin, Kam-Fai Wong, Fei Tan"
-      year: 2025
-      description: "EMNLP 2025 (Accepted)."
-    - title: "Flexibly Utilize Memory for Long-Term Conversation via a Fragment-then-Compose Framework"
-      authors: "Cai Ke, <u>Yiming Du</u>, Bin Liang, Xiang Yifan, Lin Gui, Zhongyang Li, Baojun Wang, Yue Yu, Hui Wang, Kam-Fai Wong, Ruifeng Xu"
-      year: 2025
-      description: "EMNLP 2025 (Accepted, Oral)."
-    - title: "Rethinking Memory in AI: Taxonomy, Operations, Topics, and Future Directions"
-      authors: "<u>Yiming Du*</u>, Wenyu Huang*, Danna Zheng*, Zhaowei Wang, Sebastien Montella, Mirella Lapata, Kam-Fai Wong, Jeff Z. Pan"
-      year: 2025
-      description: "arXiv (under review). A comprehensive survey on memory in AI."
-      link: "https://github.com/Elvin-Yiming-Du/Survey_Memory_in_AI"
-    - title: "MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models"
-      authors: "Xiyu Ren, Zhaowei Wang, <u>Yiming Du</u>, Zhongwei Xie, Chi Liu, Xinlin Yang, Haoyue Feng, Wenjun Pan, Tianshi Zheng, Baixuan Xu, Zhengnan Li, Yangqiu Song, Ginny Wong, Simon See"
-      year: 2025
-      description: "arXiv:2605.14906. Benchmark for multimodal long-term memory in LVLMs."
-      link: "https://huggingface.co/papers/2605.14906"
-    - title: "A New Formula for Sticker Retrieval: Reply with Stickers in Multi-Modal and Multi-Session Conversation"
-      authors: "Bingbing Wang*, <u>Yiming Du*</u>, Bin Liang, Zhixin Bai, Baojun Wang, Ruifeng Xu, Kam-Fai Wong"
-      year: 2025
-      description: "AAAI 2025 (co-first author)."
-      link: "https://ojs.aaai.org/index.php/AAAI/article/view/34720"
-    - title: "Fine-tuning after Prompting: an Explainable Way for Classification"
-      authors: "Zhengyi Zhao*, Shubo Zhang*, <u>Yiming Du</u>, Bin Liang, Baojun Wang, Zhongyang Li, Binyang Li, Kam-Fai Wong"
-      year: 2025
-      description: "ARR Oct 2025 (under review)."
-    - title: "A Comprehensive Study of Multilingual Confidence Estimation on Large Language Models"
-      authors: "Boyang Xue, Hongru Wang, Rui Wang, Sheng Wang, Zezhong Wang, <u>Yiming Du</u>, Kam-Fai Wong"
-      year: 2025
-      description: "ACL 2025 Findings."
-    - title: "PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Fusion in Question Answering"
-      authors: "<u>Yiming Du</u>, Hongru Wang, Zhengyi Zhao, Bin Liang, Baojun Wang, Wanjun Zhong, Zezhong Wang, Kam-Fai Wong"
-      year: 2024
-      description: "ACL-SIGHAN 2024 (Best Paper)."
-      link: "https://aclanthology.org/2024.sighan-1.18/"
-    - title: "M3SUM: A Novel Unsupervised Language-Guided Video Summarization"
-      authors: "Hongru Wang*, Baohang Zhou*, Zhengkun Zhang, <u>Yiming Du</u>, David Ho, Kam-Fai Wong"
-      year: 2024
-      description: "ICASSP 2024."
-    - title: "A Survey of the Evolution of Language Model-Based Dialogue Systems"
-      authors: "Hongru Wang, Lingzhi Wang, <u>Yiming Du</u>, Liang Chen, Jingyan Zhou, Yufei Wang, Kam-Fai Wong"
-      year: 2023
-      description: "Under review."
-    - title: "UniTRec: A Unified Text-to-Text Transformer and Joint Contrastive Learning Framework for Text-based Recommendation"
-      authors: "Zhiming Mao, Huimin Wang, <u>Yiming Du</u>, Kam-Fai Wong"
-      year: 2023
-      description: "ACL 2023."
+    - year: 2024
+      items:
+        - "Overseas Research Attachment Programme (ORAP) Award, CUHK"
+        - "Best Paper Award, ACL-SIGHAN 2024 (for PerLTQA)"
+    - year: 2020
+      items:
+        - "1st Place, Jiangsu Postgraduate Mathematical Modeling Scientific Research Innovation Practice Competition"
+    - year: "2018 – 2020"
+      items:
+        - "Excellent Scholarships: Shenzhen Stock Exchange, Southeast University, Huawei, Keyuan Automation"
+    - year: 2018
+      items:
+        - "1st Place, Chinese Undergraduate Computer Design Contest"
+        - "Meritorious Winner, Mathematical Contest in Modeling (MCM)"
 
 - title: Patents
   type: time_table
@@ -164,69 +122,7 @@
       description:
         - "Inventors: Baojun Wang, <u>Yiming Du</u>, Kam-Fai Wong."
 
-- title: Projects
-  type: time_table
-  contents:
-    - title: "Human-like Memory Integration for Dialogue System"
-      year: "Jan. 2023 – Jan. 2025"
-      description:
-        - "Project Lead for a research group focused on memory-augmented dialogue systems, coordinating research efforts that resulted in multiple publications and a functional system demo."
-        - "Tech: Python."
-    - title: "Multi-model Summarization System"
-      year: "Oct. 2022 – Oct. 2024"
-      description:
-        - "Led the development of an advanced multi-modal summarization system, enhancing the integration of audio, image, and text via LLMs."
-        - "Tech: Java, Python."
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 2024
-      items:
-        - "Overseas Research Attachment Programme (ORAP) Award, CUHK"
-    - year: "2018 – 2020"
-      items:
-        - "Excellent Scholarships: Shenzhen Stock Exchange, Southeast University, Huawei, Keyuan Automation"
-    - year: 2020
-      items:
-        - "1st Place, Jiangsu Postgraduate Mathematical Modeling Scientific Research Innovation Practice Competition"
-    - year: 2018
-      items:
-        - "1st Place, Chinese Undergraduate Computer Design Contest"
-        - "Meritorious Winner, Mathematical Contest in Modeling (MCM)"
-
-- title: Leadership
-  type: time_table
-  contents:
-    - title: "Project Leader, MoE Lab"
-      institution: "The Chinese University of Hong Kong"
-      description:
-        - "Led development of a memory-augmented dialogue system, delivering both research outcomes and a dialogue system demo."
-    - title: "Group Leader, Atur Lab"
-      institution: "Southeast University"
-      description:
-        - "Organized a series of reports on Representation Learning with 5 group members; responsible for designing the report scheme and quality control."
-    - title: "Forum Organizer"
-      institution: "School of Computer Science and Engineering, Southeast University"
-      description:
-        - "Organized the 2021 academic forum at the School of Computer Science and Engineering, covering Artificial Intelligence, Image Processing, Software Engineering, and Computer Network."
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: "Memory in AI"
-      items:
-        - "Long-term & parametric memory"
-        - "Reinforcement Learning for LLM Agents"
-        - "Temporal reasoning"
-        - "Personalization in dialogue systems"
-
 - title: Services
   type: list
   contents:
-    - "Reviewer: ACL, EMNLP, IJCAI, KBS, etc."
-
-- title: Other Interests
-  type: list
-  contents:
-    - "<u>Hobbies:</u> Hiking, Tennis, Swimming"
+    - "Reviewer: ICLR, ACL, EMNLP, IJCAI, KBS, etc."

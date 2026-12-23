@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-We introduce **LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents**. Read the [paper](https://arxiv.org/abs/2608.17393) and explore the [code](https://github.com/LegoX/Lego-RL), [models](https://huggingface.co/collections/Lego-X/lego-rl), and [documentation](https://lego-rl.pages.dev/docs).
+🚀 We introduce **LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents**. Read the [paper](https://arxiv.org/abs/2608.17393) and explore the [code](https://github.com/LegoX/Lego-RL), [models](https://huggingface.co/collections/Lego-X/lego-rl), and [documentation](https://lego-rl.pages.dev/docs).

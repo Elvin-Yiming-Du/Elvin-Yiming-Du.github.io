@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /
 subtitle: >
-  Email: <a href='mailto:ydu@se.cuhk.edu.hk'>ydu@se.cuhk.edu.hk</a>
+  Email: <a href='mailto:ymdu@link.cuhk.edu.hk'>ymdu@link.cuhk.edu.hk</a>
 
 profile:
   align: right
@@ -20,7 +20,7 @@ social: true
 announcements:
   enabled: true
   scrollable: true
-  limit: 6
+  limit: 8
 
 latest_posts:
   enabled: false
@@ -30,24 +30,61 @@ Hi, I am **Yiming (Elvin) DU**, a researcher at **Huawei Hong Kong Research Inst
 
 I received my Ph.D. from **The Chinese University of Hong Kong**, where I was supervised by [Prof. Kam-Fai Wong](https://www.se.cuhk.edu.hk/people/academic-staff/prof-wong-kam-fai/) in the Department of SEEM and the [MoE Key Laboratory of High Confidence Software Technologies](https://www1.se.cuhk.edu.hk/~moelab/). From January to June 2025, I visited [EdinburghNLP](https://edinburghnlp.inf.ed.ac.uk/), working with [Prof. Jeff Z. Pan](https://knowledge-representation.org/j.z.pan/). Previously, I interned at Huawei Noah's Ark Lab and SenseTime Research, and conducted research at Imperial College London and City University of Hong Kong. I received my M.Eng. and B.Eng. in Computer Science from Southeast University.
 
-My broader goal is to build agents that learn from interaction, retain useful experience, and reliably solve complex tasks over time. My work has appeared in venues including ICLR, AAAI, EMNLP, and ACM Computing Surveys.
+My broader goal is to build agents that learn from interaction, retain useful experience, and reliably solve complex tasks over time. My work has appeared in venues including **ICLR**, **ACL**, **EMNLP**, **AAAI**, and **ACM Computing Surveys**.
 
 #### Research Interests
 
-- **Coding Agents & Agentic Reinforcement Learning.** Long-horizon learning in real software engineering environments, harness-native training, and training–inference consistency. I study how to train reliable coding agents within the tools and execution workflows they use at deployment.
-  <br/>*Representative works:* [LEGO-RL](https://arxiv.org/abs/2608.17393), [SWE-Lego](https://arxiv.org/abs/2601.01426).
+<div class="research-grid">
+  <div class="research-card reveal-on-scroll">
+    <div class="research-card-title">Coding Agents &amp; Agentic Reinforcement Learning</div>
+    <p>Long-horizon learning in real software engineering environments, harness-native training, and training–inference consistency. I study how to train reliable coding agents within the tools and execution workflows they use at deployment.</p>
+    <div class="research-tags">
+      <a class="research-pill" href="https://arxiv.org/abs/2608.17393">LEGO-RL</a>
+      <a class="research-pill" href="https://arxiv.org/abs/2612.00862">LegoReview</a>
+      <a class="research-pill" href="https://arxiv.org/abs/2606.03461">Terminal-Lego</a>
+      <a class="research-pill" href="https://arxiv.org/abs/2601.01426">SWE-Lego</a>
+    </div>
+  </div>
 
-- **Memory & Reasoning for LLM Agents.** Long-term and multimodal memory, temporal reasoning, and retrieval over extended interactions, connecting my earlier work on personal assistants with agents that learn from experience.
-  <br/>*Representative works:* [MEMORY-T1 (ICLR 2026)](/publications/), [MemGuide (AAAI 2026)](/publications/), [MemLens](https://arxiv.org/abs/2605.14906), [Multimodal Retrieval Heads](https://arxiv.org/abs/2605.27243), [PerLTQA (Best Paper, SIGHAN 2024)](/publications/), [Rethinking Memory in AI](https://github.com/Elvin-Yiming-Du/Survey_Memory_in_AI).
+  <div class="research-card reveal-on-scroll">
+    <div class="research-card-title">Memory &amp; Reasoning for LLM Agents</div>
+    <p>Long-term and multimodal memory, temporal reasoning, and retrieval over extended interactions, connecting personal assistants with agents that learn from experience.</p>
+    <div class="research-tags">
+      <a class="research-pill" href="https://arxiv.org/abs/2605.14906">MemLens (ICLR 2027)</a>
+      <a class="research-pill" href="https://openreview.net/forum?id=vQf2YR2Kpd">MEMORY-T1 (ICLR 2026)</a>
+      <a class="research-pill" href="https://aclanthology.org/2026.emnlp-main.1264/">Retrieval Heads (EMNLP 2026)</a>
+      <a class="research-pill" href="/publications/">MemGuide (AAAI 2026)</a>
+      <a class="research-pill" href="https://aclanthology.org/2024.sighan-1.18/">PerLTQA (Best Paper)</a>
+      <a class="research-pill" href="https://github.com/Elvin-Yiming-Du/Survey_Memory_in_AI">Memory Survey</a>
+    </div>
+  </div>
 
-- **Data & Learning for Interactive Agents.** High-quality trajectory and dialogue data, robust supervised fine-tuning, and personalized multi-turn interaction, spanning software engineering agents and conversational assistants.
-  <br/>*Representative works:* [SWE-Lego](https://arxiv.org/abs/2601.01426), [ReSURE (EMNLP 2025)](/publications/), [Flexibly Utilize Memory (EMNLP 2025)](/publications/), [Sticker Retrieval (AAAI 2025)](/publications/).
+  <div class="research-card reveal-on-scroll">
+    <div class="research-card-title">Data &amp; Learning for Interactive Agents</div>
+    <p>High-quality trajectory and dialogue data, verifiable feedback pipelines, robust supervised fine-tuning, and personalized multi-turn interaction spanning coding and conversational agents.</p>
+    <div class="research-tags">
+      <a class="research-pill" href="https://arxiv.org/abs/2601.01426">SWE-Lego</a>
+      <a class="research-pill" href="https://aclanthology.org/2026.acl-long.198/">EventWeave (ACL 2026)</a>
+      <a class="research-pill" href="/publications/">ReSURE (EMNLP 2025)</a>
+      <a class="research-pill" href="/publications/">FlexMem (EMNLP 2025)</a>
+      <a class="research-pill" href="https://ojs.aaai.org/index.php/AAAI/article/view/34720">Sticker Retrieval (AAAI 2025)</a>
+    </div>
+  </div>
+</div>
 
 #### Featured Project
 
-**LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents** brings reinforcement learning to native coding-agent harnesses, with an emphasis on faithful optimization, reliable execution, and observable training.
-
-[Paper](https://arxiv.org/abs/2608.17393) · [GitHub](https://github.com/LegoX/Lego-RL) · [Hugging Face](https://huggingface.co/collections/Lego-X/lego-rl) · [Project / Docs](https://lego-rl.pages.dev/docs)
+<div class="featured-project-card reveal-on-scroll">
+  <div class="featured-badge">Featured Open-Source Framework</div>
+  <div class="featured-title">LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents</div>
+  <p class="featured-desc">Brings reinforcement learning directly to native coding-agent harnesses, with an emphasis on faithful optimization, reliable sandboxed execution, and observable trajectory-level training.</p>
+  <div class="featured-actions">
+    <a class="featured-btn primary" href="https://arxiv.org/abs/2608.17393" target="_blank" rel="noopener noreferrer">Paper</a>
+    <a class="featured-btn" href="https://github.com/LegoX/Lego-RL" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a class="featured-btn" href="https://huggingface.co/collections/Lego-X/lego-rl" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+    <a class="featured-btn" href="https://lego-rl.pages.dev/docs" target="_blank" rel="noopener noreferrer">Project / Docs</a>
+  </div>
+</div>
 
 #### Honors & Awards
 
@@ -59,5 +96,5 @@ My broader goal is to build agents that learn from interaction, retain useful ex
 
 #### Academic Services
 
-- **Reviewer:** ACL, EMNLP, IJCAI, Knowledge-Based Systems (KBS), etc.
+- **Reviewer:** ICLR, ACL, EMNLP, IJCAI, Knowledge-Based Systems (KBS), etc.
 - **Patent:** *A dialogue memory storage, extraction and electronical device* — Baojun Wang, Yiming Du, Kam-Fai Wong (Huawei, 2024).

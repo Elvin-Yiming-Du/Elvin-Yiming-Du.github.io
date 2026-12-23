@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-New collaborative work: **Can Retrieval Heads See Images? Multimodal Retrieval Heads in Long-Context Vision-Language Models**. Read the [paper](https://arxiv.org/abs/2605.27243).
+📄 New collaborative work: **Can Retrieval Heads See Images? Multimodal Retrieval Heads in Long-Context Vision-Language Models**. Read the [paper](https://arxiv.org/abs/2605.27243).
